@@ -1,0 +1,50 @@
+name: Reportar un problema
+description: Informa de un error o comportamiento inesperado de R3E Brake Trainer
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudar a mejorar R3E Brake Trainer. No incluyas tokens, contraseñas ni datos privados.
+  - type: input
+    id: version
+    attributes:
+      label: Versión del entrenador
+      description: Salida de `R3EBrakeTrainer.exe --version`
+      placeholder: "1.6.0"
+    validations:
+      required: true
+  - type: input
+    id: raceroom
+    attributes:
+      label: Versión / build de RaceRoom
+  - type: input
+    id: car_track
+    attributes:
+      label: Coche y circuito/trazado
+      placeholder: "Alpine A110 Cup · Autodromo do Algarve — Grand Prix"
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Modo de juego
+      options:
+        - Práctica
+        - Clasificación
+        - Carrera
+        - Hotlap / Time Attack
+        - Práctica de sectores (S1/S2/S3)
+        - Modo demo
+        - Otro
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripción del problema
+      description: Qué ocurre, qué esperabas y pasos para reproducirlo
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Registro o capturas (opcional)
+      description: Puedes pegar el fragmento relevante de data\logs\trainer.log o adjuntar capturas
+      render: text

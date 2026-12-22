@@ -1,0 +1,16 @@
+name: Sugerir una mejora
+description: Propón una idea o mejora para R3E Brake Trainer
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea o mejora
+      description: Explica qué te gustaría que hiciera el entrenador y por qué
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Caso de uso (opcional)
+      description: Cuándo o cómo lo usarías en RaceRoom
